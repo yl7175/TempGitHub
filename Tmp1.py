@@ -8,5 +8,5 @@ def fibonacci(count: int) -> list[int]:
 
 	return sequence
 
-
+# Print the first 10 Fibonacci numbers
 print(fibonacci(10))
